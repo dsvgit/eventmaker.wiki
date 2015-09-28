@@ -49,3 +49,5 @@
 ![https://github.com/dsvgit/eventmaker/blob/master/docs/images/organizer_approve.PNG](https://github.com/dsvgit/eventmaker/blob/master/docs/images/organizer_approve.PNG)
 
 Более подробно логика работы описана в функциональных требованиях. В рамках проекта реализована не вся логика, только основная.
+
+[Демонстрационное видео](https://github.com/dsvgit/eventmaker/blob/master/docs/video/bandicam%202015-09-28%2015-00-31-225.avi)
