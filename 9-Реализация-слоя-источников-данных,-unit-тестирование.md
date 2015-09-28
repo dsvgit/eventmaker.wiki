@@ -70,3 +70,5 @@ public interface ICompanyRepository extends IRepository<Company> {
 
 CompanyDAO и ConnectionFactory покрыты тестами:
 ![https://github.com/dsvgit/eventmaker/blob/master/docs/images/da_tests.PNG](https://github.com/dsvgit/eventmaker/blob/master/docs/images/da_tests.PNG)
+
+[test/eventmaker/dao](https://github.com/dsvgit/eventmaker/tree/master/app/EventMaker/test/eventmaker/dao)
